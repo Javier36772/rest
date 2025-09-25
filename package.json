@@ -1,0 +1,24 @@
+{
+  "name": "rest",
+  "version": "1.0.0",
+  "description": "API REST solo GET sin base de datos usando Node y Express",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "C:\\Progra~1\\nodejs\\node.exe src/server.js",
+    "dev": "C:\\Progra~1\\nodejs\\node.exe src/server.js"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "rest",
+    "api"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "morgan": "^1.10.0"
+  }
+} 
